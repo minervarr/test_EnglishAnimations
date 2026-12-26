@@ -1,5 +1,5 @@
 """Behavior test of render.sh with a FAKE `uv` (no manim, no rendering).
-usage: render_sh.py <src_dir> <scratch_dir>"""
+usage: render_sh.py <repo_dir> <scratch_dir>"""
 import os
 import pathlib
 import shutil
